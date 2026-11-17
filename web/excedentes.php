@@ -9,7 +9,7 @@ $pdo = new PDO($dsn, getenv('DB_USER'), getenv('DB_PASS'));
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 // consulto los excedentes que tienen kilos disponibles
 $stmt = $pdo->query(
-    "SELECT producto, productor, pueblo, kilos, precio_kg
+    "SELECT producto, productor, pueblo, kilos, precio_kg, valor
     FROM excedentes
     WHERE kilos > 0"
 );

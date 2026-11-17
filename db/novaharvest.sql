@@ -21,13 +21,14 @@ CREATE TABLE avisos (
 );
 
 -- inserto los excedentes iniciales
-INSERT INTO excedentes (producto, productor, pueblo, kilos, precio_kg)
+INSERT INTO excedentes (producto, productor, pueblo, kilos, precio_kg, valor)
 VALUES
 ('Cereza Picota', 'Huerta Los Castaños', 'Cabezuela del Valle', 223, 2.24),
 ('Castaña', 'Finca El Rebollar', 'Rebollar', 150, 2.10),
 ('Higo', 'Huerto La Garganta', 'Navaconcejo', 35, 2.80),
 ('Tomate de colgar', 'Hermanos Sánchez', 'Jerte', 80, 1.10),
 ('Calabacín', 'Huerta Los Castaños', 'Cabezuela del Valle', 0, 0.90);
+('Manzana', 'Cáceres', 'Plasencia', 10, 10);
 
 -- retiro los privilegios iniciales del usuario sobre esta base de datos
 REVOKE ALL PRIVILEGES ON novaharvest.* FROM 'novaharvest_app'@'%';
